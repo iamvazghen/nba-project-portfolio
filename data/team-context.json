@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-28",
   "model": "gemini-2.5-flash",
   "teams": {
     "ATL": {
-      "upside": 1,
-      "apron": "",
-      "note": ""
+      "upside": 1.4,
+      "apron": "1st",
+      "note": "McCollum/Newell injured. Over tax, 1st apron hard-cap. Many expiring deals, draft assets. Buyer for rim protector."
     },
     "BOS": {
       "upside": 1,
