@@ -1,36 +1,1899 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-01",
   "model": "gemini-2.5-flash",
   "teams": {
-    "ATL": [],
-    "BOS": [],
-    "BKN": [],
-    "CHA": [],
-    "CHI": [],
-    "CLE": [],
-    "DET": [],
-    "IND": [],
-    "MIA": [],
-    "MIL": [],
-    "NYK": [],
-    "ORL": [],
-    "PHI": [],
+    "ATL": [
+      {
+        "name": "Jalen Johnson",
+        "role": "S",
+        "impact": 4,
+        "min": 33,
+        "exp": 5
+      },
+      {
+        "name": "Dyson Daniels",
+        "role": "S",
+        "impact": 3,
+        "min": 32,
+        "exp": 5
+      },
+      {
+        "name": "Onyeka Okongwu",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 7
+      },
+      {
+        "name": "Nickeil Alexander-Walker",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 8
+      },
+      {
+        "name": "Kingston Flemings",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 0
+      },
+      {
+        "name": "Luguentz Dort",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 8
+      },
+      {
+        "name": "Corey Kispert",
+        "role": "B",
+        "impact": 1,
+        "min": 22,
+        "exp": 5
+      },
+      {
+        "name": "Aaron Wiggins",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 6
+      },
+      {
+        "name": "Zuby Ejiofor",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "BOS": [
+      {
+        "name": "Jayson Tatum",
+        "role": "S",
+        "impact": 7,
+        "min": 36,
+        "exp": 10
+      },
+      {
+        "name": "Paul George",
+        "role": "S",
+        "impact": 5,
+        "min": 32,
+        "exp": 17
+      },
+      {
+        "name": "Derrick White",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 10
+      },
+      {
+        "name": "Sam Hauser",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 6
+      },
+      {
+        "name": "Neemias Queta",
+        "role": "S",
+        "impact": 0,
+        "min": 25,
+        "exp": 5
+      },
+      {
+        "name": "Payton Pritchard",
+        "role": "B",
+        "impact": 1,
+        "min": 22,
+        "exp": 7
+      },
+      {
+        "name": "Luka Garza",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 5
+      },
+      {
+        "name": "Hugo González",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 2
+      },
+      {
+        "name": "Dillon Mitchell",
+        "role": "B",
+        "impact": -2,
+        "min": 12,
+        "exp": 0
+      }
+    ],
+    "BKN": [
+      {
+        "name": "Julius Randle",
+        "role": "S",
+        "impact": 4,
+        "min": 34,
+        "exp": 13
+      },
+      {
+        "name": "Michael Porter Jr.",
+        "role": "S",
+        "impact": 3,
+        "min": 33,
+        "exp": 10
+      },
+      {
+        "name": "Day'Ron Sharpe",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 6
+      },
+      {
+        "name": "Mikel Brown Jr.",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 0
+      },
+      {
+        "name": "Egor Demin",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 0
+      },
+      {
+        "name": "Noah Clowney",
+        "role": "B",
+        "impact": 0,
+        "min": 22,
+        "exp": 4
+      },
+      {
+        "name": "Keon Ellis",
+        "role": "B",
+        "impact": 0,
+        "min": 19,
+        "exp": 5
+      },
+      {
+        "name": "Josh Minott",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 4
+      },
+      {
+        "name": "Moritz Wagner",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 8
+      }
+    ],
+    "CHA": [
+      {
+        "name": "Brandon Miller",
+        "role": "S",
+        "impact": 4,
+        "min": 33,
+        "exp": 2
+      },
+      {
+        "name": "Naz Reid",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 8
+      },
+      {
+        "name": "Coby White",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 8
+      },
+      {
+        "name": "Moussa Diabate",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 3
+      },
+      {
+        "name": "Grant Williams",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 7
+      },
+      {
+        "name": "Dennis Schroder",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 12
+      },
+      {
+        "name": "Royce O'Neale",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 10
+      },
+      {
+        "name": "Sion James",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 0
+      },
+      {
+        "name": "Ryan Kalkbrenner",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 0
+      }
+    ],
+    "CHI": [
+      {
+        "name": "Josh Giddey",
+        "role": "S",
+        "impact": 3,
+        "min": 32,
+        "exp": 6
+      },
+      {
+        "name": "Matas Buzelis",
+        "role": "S",
+        "impact": 2,
+        "min": 30,
+        "exp": 0
+      },
+      {
+        "name": "Isaac Okoro",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 7
+      },
+      {
+        "name": "Jalen Smith",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 7
+      },
+      {
+        "name": "Nicolas Claxton",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 8
+      },
+      {
+        "name": "Patrick Williams",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 7
+      },
+      {
+        "name": "Tre Jones",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 7
+      },
+      {
+        "name": "Buddy Hield",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 12
+      },
+      {
+        "name": "Zach Collins",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 9
+      }
+    ],
+    "CLE": [
+      {
+        "name": "Donovan Mitchell",
+        "role": "S",
+        "impact": 5,
+        "min": 35,
+        "exp": 8
+      },
+      {
+        "name": "James Harden",
+        "role": "S",
+        "impact": 4,
+        "min": 32,
+        "exp": 18
+      },
+      {
+        "name": "Jarrett Allen",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 10
+      },
+      {
+        "name": "Peyton Watson",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 4
+      },
+      {
+        "name": "Sam Merrill",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 6
+      },
+      {
+        "name": "Tyrese Proctor",
+        "role": "B",
+        "impact": 0,
+        "min": 22,
+        "exp": 0
+      },
+      {
+        "name": "Mario Hezonja",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 12
+      },
+      {
+        "name": "Thomas Bryant",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 10
+      },
+      {
+        "name": "Jaylon Tyson",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 0
+      }
+    ],
+    "DET": [
+      {
+        "name": "Cade Cunningham",
+        "role": "S",
+        "impact": 5,
+        "min": 35,
+        "exp": 6
+      },
+      {
+        "name": "Jaden Ivey",
+        "role": "S",
+        "impact": 3,
+        "min": 32,
+        "exp": 5
+      },
+      {
+        "name": "Ausar Thompson",
+        "role": "S",
+        "impact": 2,
+        "min": 30,
+        "exp": 3
+      },
+      {
+        "name": "Isaiah Stewart",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 7
+      },
+      {
+        "name": "Jalen Duren",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 5
+      },
+      {
+        "name": "Marcus Sasser",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 4
+      },
+      {
+        "name": "Kevin Knox",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 8
+      },
+      {
+        "name": "Isaiah Joe",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 7
+      },
+      {
+        "name": "Duncan Robinson",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 9
+      }
+    ],
+    "IND": [
+      {
+        "name": "Tyrese Haliburton",
+        "role": "S",
+        "impact": 6,
+        "min": 35,
+        "exp": 7
+      },
+      {
+        "name": "Bennedict Mathurin",
+        "role": "S",
+        "impact": 3,
+        "min": 32,
+        "exp": 5
+      },
+      {
+        "name": "Aaron Nesmith",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 7
+      },
+      {
+        "name": "Obi Toppin",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 7
+      },
+      {
+        "name": "Myles Turner",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 12
+      },
+      {
+        "name": "Andrew Nembhard",
+        "role": "B",
+        "impact": 0,
+        "min": 23,
+        "exp": 5
+      },
+      {
+        "name": "Jarace Walker",
+        "role": "B",
+        "impact": 0,
+        "min": 19,
+        "exp": 3
+      },
+      {
+        "name": "Ben Sheppard",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 3
+      },
+      {
+        "name": "Jalen Smith",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 7
+      }
+    ],
+    "MIA": [
+      {
+        "name": "Giannis Antetokounmpo",
+        "role": "S",
+        "impact": 8,
+        "min": 36,
+        "exp": 15
+      },
+      {
+        "name": "Bam Adebayo",
+        "role": "S",
+        "impact": 5,
+        "min": 33,
+        "exp": 10
+      },
+      {
+        "name": "Andrew Wiggins",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 13
+      },
+      {
+        "name": "Klay Thompson",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 16
+      },
+      {
+        "name": "Davion Mitchell",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 6
+      },
+      {
+        "name": "Tim Hardaway Jr.",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 14
+      },
+      {
+        "name": "Nikola Jovic",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 5
+      },
+      {
+        "name": "Bobby Portis",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 12
+      },
+      {
+        "name": "Pelle Larsson",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 2
+      }
+    ],
+    "MIL": [
+      {
+        "name": "Tyler Herro",
+        "role": "S",
+        "impact": 4,
+        "min": 32,
+        "exp": 8
+      },
+      {
+        "name": "Kyle Kuzma",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 10
+      },
+      {
+        "name": "Brayden Burries",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 0
+      },
+      {
+        "name": "Myles Turner",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 12
+      },
+      {
+        "name": "Jaime Jaquez Jr.",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 3
+      },
+      {
+        "name": "Ryan Rollins",
+        "role": "B",
+        "impact": 0,
+        "min": 22,
+        "exp": 5
+      },
+      {
+        "name": "Kevin Porter Jr.",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 8
+      },
+      {
+        "name": "Gary Trent Jr.",
+        "role": "B",
+        "impact": 0,
+        "min": 16,
+        "exp": 8
+      },
+      {
+        "name": "Bobby Portis",
+        "role": "B",
+        "impact": 0,
+        "min": 15,
+        "exp": 12
+      }
+    ],
+    "NYK": [
+      {
+        "name": "Jalen Brunson",
+        "role": "S",
+        "impact": 6,
+        "min": 35,
+        "exp": 9
+      },
+      {
+        "name": "OG Anunoby",
+        "role": "S",
+        "impact": 3,
+        "min": 32,
+        "exp": 9
+      },
+      {
+        "name": "Karl-Anthony Towns",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 12
+      },
+      {
+        "name": "Josh Hart",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 10
+      },
+      {
+        "name": "Mikal Bridges",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 9
+      },
+      {
+        "name": "Landry Shamet",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 9
+      },
+      {
+        "name": "Miles McBride",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 6
+      },
+      {
+        "name": "Jose Alvarado",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 6
+      },
+      {
+        "name": "Tyler Kolek",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "ORL": [
+      {
+        "name": "Franz Wagner",
+        "role": "S",
+        "impact": 5,
+        "min": 34,
+        "exp": 6
+      },
+      {
+        "name": "Desmond Bane",
+        "role": "S",
+        "impact": 4,
+        "min": 32,
+        "exp": 7
+      },
+      {
+        "name": "Wendell Carter Jr.",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 8
+      },
+      {
+        "name": "Anthony Black",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 4
+      },
+      {
+        "name": "Jalen Suggs",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 6
+      },
+      {
+        "name": "Kevin Porter Jr.",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 8
+      },
+      {
+        "name": "Tristan Da Silva",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 0
+      },
+      {
+        "name": "Jevon Carter",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 11
+      },
+      {
+        "name": "Jamal Cain",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 5
+      }
+    ],
+    "PHI": [
+      {
+        "name": "Joel Embiid",
+        "role": "S",
+        "impact": 8,
+        "min": 34,
+        "exp": 12
+      },
+      {
+        "name": "Jaylen Brown",
+        "role": "S",
+        "impact": 5,
+        "min": 32,
+        "exp": 11
+      },
+      {
+        "name": "LeBron James",
+        "role": "S",
+        "impact": 4,
+        "min": 29,
+        "exp": 22
+      },
+      {
+        "name": "Tyrese Maxey",
+        "role": "S",
+        "impact": 4,
+        "min": 30,
+        "exp": 6
+      },
+      {
+        "name": "Kentavious Caldwell-Pope",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 15
+      },
+      {
+        "name": "Anfernee Simons",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 9
+      },
+      {
+        "name": "Dean Wade",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 8
+      },
+      {
+        "name": "Dominick Barlow",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 3
+      },
+      {
+        "name": "Johni Broome",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 2
+      }
+    ],
     "TOR": [],
-    "WAS": [],
-    "DAL": [],
-    "DEN": [],
-    "GSW": [],
-    "HOU": [],
-    "LAC": [],
-    "LAL": [],
-    "MEM": [],
-    "MIN": [],
-    "NOP": [],
-    "OKC": [],
-    "PHX": [],
-    "POR": [],
-    "SAC": [],
-    "SAS": [],
-    "UTA": []
+    "WAS": [
+      {
+        "name": "Anthony Davis",
+        "role": "S",
+        "impact": 6,
+        "min": 34,
+        "exp": 15
+      },
+      {
+        "name": "AJ Dybantsa",
+        "role": "S",
+        "impact": 4,
+        "min": 32,
+        "exp": 0
+      },
+      {
+        "name": "Trae Young",
+        "role": "S",
+        "impact": 4,
+        "min": 30,
+        "exp": 9
+      },
+      {
+        "name": "Alexandre Sarr",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 2
+      },
+      {
+        "name": "KyShawn George",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 0
+      },
+      {
+        "name": "Bilal Coulibaly",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 3
+      },
+      {
+        "name": "Khris Middleton",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 16
+      },
+      {
+        "name": "Deandre Ayton",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 9
+      },
+      {
+        "name": "Tre Johnson",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "DAL": [
+      {
+        "name": "Cooper Flagg",
+        "role": "S",
+        "impact": 5,
+        "min": 34,
+        "exp": 2
+      },
+      {
+        "name": "Zaccharie Risacher",
+        "role": "S",
+        "impact": 2,
+        "min": 30,
+        "exp": 2
+      },
+      {
+        "name": "P.J. Washington",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 9
+      },
+      {
+        "name": "Daniel Gafford",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 7
+      },
+      {
+        "name": "Naji Marshall",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 7
+      },
+      {
+        "name": "Caleb Martin",
+        "role": "B",
+        "impact": 0,
+        "min": 22,
+        "exp": 8
+      },
+      {
+        "name": "Morez Johnson Jr.",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 0
+      },
+      {
+        "name": "Walter Clayton Jr.",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 0
+      },
+      {
+        "name": "Santi Aldama",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 5
+      }
+    ],
+    "DEN": [
+      {
+        "name": "Nikola Jokic",
+        "role": "S",
+        "impact": 9,
+        "min": 36,
+        "exp": 12
+      },
+      {
+        "name": "Jamal Murray",
+        "role": "S",
+        "impact": 6,
+        "min": 34,
+        "exp": 10
+      },
+      {
+        "name": "Aaron Gordon",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 13
+      },
+      {
+        "name": "Christian Braun",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 5
+      },
+      {
+        "name": "Cameron Johnson",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 9
+      },
+      {
+        "name": "DeMar DeRozan",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 18
+      },
+      {
+        "name": "Marvin Bagley III",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 10
+      },
+      {
+        "name": "Trevon Brazile",
+        "role": "B",
+        "impact": 0,
+        "min": 16,
+        "exp": 0
+      },
+      {
+        "name": "Spencer Jones",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 2
+      }
+    ],
+    "GSW": [
+      {
+        "name": "Stephen Curry",
+        "role": "S",
+        "impact": 8,
+        "min": 34,
+        "exp": 18
+      },
+      {
+        "name": "Draymond Green",
+        "role": "S",
+        "impact": 4,
+        "min": 30,
+        "exp": 15
+      },
+      {
+        "name": "Kristaps Porzingis",
+        "role": "S",
+        "impact": 3,
+        "min": 29,
+        "exp": 12
+      },
+      {
+        "name": "Brandin Podziemski",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 3
+      },
+      {
+        "name": "Yaxel Lendeborg",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 0
+      },
+      {
+        "name": "De'Anthony Melton",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 9
+      },
+      {
+        "name": "Buddy Hield",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 12
+      },
+      {
+        "name": "Moses Moody",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 6
+      },
+      {
+        "name": "Trayce Jackson-Davis",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 4
+      }
+    ],
+    "HOU": [
+      {
+        "name": "Kevin Durant",
+        "role": "S",
+        "impact": 7,
+        "min": 34,
+        "exp": 20
+      },
+      {
+        "name": "Alperen Sengun",
+        "role": "S",
+        "impact": 4,
+        "min": 32,
+        "exp": 6
+      },
+      {
+        "name": "Fred VanVleet",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 12
+      },
+      {
+        "name": "Jabari Smith Jr.",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 5
+      },
+      {
+        "name": "Amen Thompson",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 4
+      },
+      {
+        "name": "Marcus Smart",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 14
+      },
+      {
+        "name": "Tari Eason",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 5
+      },
+      {
+        "name": "Steven Adams",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 15
+      },
+      {
+        "name": "Reed Sheppard",
+        "role": "B",
+        "impact": 0,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "LAC": [
+      {
+        "name": "Darius Garland",
+        "role": "S",
+        "impact": 5,
+        "min": 34,
+        "exp": 8
+      },
+      {
+        "name": "Rui Hachimura",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 8
+      },
+      {
+        "name": "Derrick Jones Jr.",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 10
+      },
+      {
+        "name": "Max Strus",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 7
+      },
+      {
+        "name": "Isaiah Jackson",
+        "role": "S",
+        "impact": 0,
+        "min": 25,
+        "exp": 5
+      },
+      {
+        "name": "Kris Dunn",
+        "role": "B",
+        "impact": 0,
+        "min": 22,
+        "exp": 11
+      },
+      {
+        "name": "Keaton Wagler",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 0
+      },
+      {
+        "name": "Gradey Dick",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 3
+      },
+      {
+        "name": "Jordan Miller",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 2
+      },
+      {
+        "name": "Brandon Ingram",
+        "role": "B",
+        "impact": 0,
+        "min": 10,
+        "exp": 11
+      }
+    ],
+    "LAL": [
+      {
+        "name": "Luka Doncic",
+        "role": "S",
+        "impact": 8,
+        "min": 37,
+        "exp": 9
+      },
+      {
+        "name": "Walker Kessler",
+        "role": "S",
+        "impact": 4,
+        "min": 32,
+        "exp": 5
+      },
+      {
+        "name": "Austin Reaves",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 6
+      },
+      {
+        "name": "Quentin Grimes",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 6
+      },
+      {
+        "name": "Ziaire Williams",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 6
+      },
+      {
+        "name": "Collin Sexton",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 9
+      },
+      {
+        "name": "Jaden Hardy",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 5
+      },
+      {
+        "name": "Matisse Thybulle",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 8
+      },
+      {
+        "name": "Jake LaRavia",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 5
+      }
+    ],
+    "MEM": [
+      {
+        "name": "Ty Jerome",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 8
+      },
+      {
+        "name": "Cedric Coward",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 0
+      },
+      {
+        "name": "Cam Spencer",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 0
+      },
+      {
+        "name": "Jaylen Wells",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 0
+      },
+      {
+        "name": "Taylor Hendricks",
+        "role": "S",
+        "impact": 1,
+        "min": 25,
+        "exp": 3
+      },
+      {
+        "name": "Javon Small",
+        "role": "B",
+        "impact": 0,
+        "min": 21,
+        "exp": 0
+      },
+      {
+        "name": "Lawson Lovering",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 0
+      },
+      {
+        "name": "Olivier-Maxence Prosper",
+        "role": "B",
+        "impact": -1,
+        "min": 18,
+        "exp": 3
+      },
+      {
+        "name": "Kris Murray",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 3
+      }
+    ],
+    "MIN": [
+      {
+        "name": "Anthony Edwards",
+        "role": "S",
+        "impact": 7,
+        "min": 35,
+        "exp": 5
+      },
+      {
+        "name": "Karl-Anthony Towns",
+        "role": "S",
+        "impact": 5,
+        "min": 33,
+        "exp": 12
+      },
+      {
+        "name": "Jaden McDaniels",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 7
+      },
+      {
+        "name": "Rudy Gobert",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 14
+      },
+      {
+        "name": "Jonathan Kuminga",
+        "role": "S",
+        "impact": 2,
+        "min": 27,
+        "exp": 7
+      },
+      {
+        "name": "Ayo Dosunmu",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 6
+      },
+      {
+        "name": "Trey Lyles",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 12
+      },
+      {
+        "name": "Nah'Shon Hyland",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 5
+      },
+      {
+        "name": "Terrence Shannon Jr.",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "NOP": [
+      {
+        "name": "Zion Williamson",
+        "role": "S",
+        "impact": 6,
+        "min": 34,
+        "exp": 8
+      },
+      {
+        "name": "Saddiq Bey",
+        "role": "S",
+        "impact": 2,
+        "min": 30,
+        "exp": 6
+      },
+      {
+        "name": "Trey Murphy III",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 5
+      },
+      {
+        "name": "Herbert Jones",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 6
+      },
+      {
+        "name": "Jeremiah Fears",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 0
+      },
+      {
+        "name": "Jordan Poole",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 7
+      },
+      {
+        "name": "Yves Missi",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 0
+      },
+      {
+        "name": "Trendon Watford",
+        "role": "B",
+        "impact": -1,
+        "min": 18,
+        "exp": 6
+      },
+      {
+        "name": "Derik Queen",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "OKC": [
+      {
+        "name": "Shai Gilgeous-Alexander",
+        "role": "S",
+        "impact": 8,
+        "min": 35,
+        "exp": 9
+      },
+      {
+        "name": "Jalen Williams",
+        "role": "S",
+        "impact": 4,
+        "min": 32,
+        "exp": 5
+      },
+      {
+        "name": "Chet Holmgren",
+        "role": "S",
+        "impact": 4,
+        "min": 30,
+        "exp": 4
+      },
+      {
+        "name": "Isaiah Hartenstein",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 10
+      },
+      {
+        "name": "Alex Caruso",
+        "role": "S",
+        "impact": 2,
+        "min": 27,
+        "exp": 8
+      },
+      {
+        "name": "Jared McCain",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 0
+      },
+      {
+        "name": "Ajay Mitchell",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 0
+      },
+      {
+        "name": "Kenrich Williams",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 8
+      },
+      {
+        "name": "Aday Mara",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "PHX": [
+      {
+        "name": "Devin Booker",
+        "role": "S",
+        "impact": 6,
+        "min": 35,
+        "exp": 12
+      },
+      {
+        "name": "Jalen Green",
+        "role": "S",
+        "impact": 3,
+        "min": 32,
+        "exp": 6
+      },
+      {
+        "name": "Dillon Brooks",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 11
+      },
+      {
+        "name": "Miles Bridges",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 8
+      },
+      {
+        "name": "Luke Kennard",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 12
+      },
+      {
+        "name": "Jordan Goodwin",
+        "role": "B",
+        "impact": 0,
+        "min": 22,
+        "exp": 5
+      },
+      {
+        "name": "Ryan Arcidiacono",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 10
+      },
+      {
+        "name": "Kevin Knox",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 8
+      },
+      {
+        "name": "Bol Bol",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 6
+      }
+    ],
+    "POR": [
+      {
+        "name": "Ja Morant",
+        "role": "S",
+        "impact": 6,
+        "min": 34,
+        "exp": 8
+      },
+      {
+        "name": "Deni Avdija",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 7
+      },
+      {
+        "name": "Jrue Holiday",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 18
+      },
+      {
+        "name": "Toumani Camara",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 3
+      },
+      {
+        "name": "Donovan Clingan",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 0
+      },
+      {
+        "name": "Scoot Henderson",
+        "role": "B",
+        "impact": 0,
+        "min": 24,
+        "exp": 2
+      },
+      {
+        "name": "Sidy Cissoko",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 0
+      },
+      {
+        "name": "Micah Potter",
+        "role": "B",
+        "impact": -1,
+        "min": 16,
+        "exp": 0
+      },
+      {
+        "name": "Branden Carlson",
+        "role": "B",
+        "impact": -1,
+        "min": 14,
+        "exp": 0
+      }
+    ],
+    "SAC": [
+      {
+        "name": "Domantas Sabonis",
+        "role": "S",
+        "impact": 5,
+        "min": 33,
+        "exp": 9
+      },
+      {
+        "name": "Zach LaVine",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 13
+      },
+      {
+        "name": "Darius Acuff Jr.",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 0
+      },
+      {
+        "name": "De'Andre Hunter",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 8
+      },
+      {
+        "name": "Keegan Murray",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 4
+      },
+      {
+        "name": "Malik Monk",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 8
+      },
+      {
+        "name": "Precious Achiuwa",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 5
+      },
+      {
+        "name": "Gabe Vincent",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 8
+      },
+      {
+        "name": "Dylan Cardwell",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "SAS": [
+      {
+        "name": "Victor Wembanyama",
+        "role": "S",
+        "impact": 9,
+        "min": 35,
+        "exp": 4
+      },
+      {
+        "name": "De'Aaron Fox",
+        "role": "S",
+        "impact": 5,
+        "min": 33,
+        "exp": 10
+      },
+      {
+        "name": "Stephon Castle",
+        "role": "S",
+        "impact": 3,
+        "min": 30,
+        "exp": 3
+      },
+      {
+        "name": "Devin Vassell",
+        "role": "S",
+        "impact": 2,
+        "min": 29,
+        "exp": 7
+      },
+      {
+        "name": "Tobias Harris",
+        "role": "S",
+        "impact": 2,
+        "min": 28,
+        "exp": 15
+      },
+      {
+        "name": "Keldon Johnson",
+        "role": "B",
+        "impact": 1,
+        "min": 24,
+        "exp": 7
+      },
+      {
+        "name": "Harrison Barnes",
+        "role": "B",
+        "impact": 0,
+        "min": 20,
+        "exp": 14
+      },
+      {
+        "name": "Julian Champagnie",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 4
+      },
+      {
+        "name": "Dylan Harper",
+        "role": "B",
+        "impact": 0,
+        "min": 15,
+        "exp": 0
+      }
+    ],
+    "UTA": [
+      {
+        "name": "Keyonte George",
+        "role": "S",
+        "impact": 4,
+        "min": 33,
+        "exp": 3
+      },
+      {
+        "name": "Lauri Markkanen",
+        "role": "B",
+        "impact": 0,
+        "min": 10,
+        "exp": 8
+      },
+      {
+        "name": "Darryn Peterson",
+        "role": "S",
+        "impact": 2,
+        "min": 30,
+        "exp": 0
+      },
+      {
+        "name": "Jusuf Nurkic",
+        "role": "S",
+        "impact": 1,
+        "min": 28,
+        "exp": 14
+      },
+      {
+        "name": "Colin Sexton",
+        "role": "S",
+        "impact": 1,
+        "min": 27,
+        "exp": 9
+      },
+      {
+        "name": "John Collins",
+        "role": "S",
+        "impact": 1,
+        "min": 26,
+        "exp": 11
+      },
+      {
+        "name": "Svi Mykhailiuk",
+        "role": "B",
+        "impact": 0,
+        "min": 22,
+        "exp": 9
+      },
+      {
+        "name": "Josh Green",
+        "role": "B",
+        "impact": 0,
+        "min": 18,
+        "exp": 6
+      },
+      {
+        "name": "Brice Sensabaugh",
+        "role": "B",
+        "impact": -1,
+        "min": 15,
+        "exp": 2
+      }
+    ]
   }
 }
